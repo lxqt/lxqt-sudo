@@ -19,8 +19,6 @@ find_package(Qt6Widgets ${QT_MINIMUM_VERSION} REQUIRED)
 find_package(Threads REQUIRED)
 message(STATUS "Building with Qt${Qt6Core_VERSION}")
 
-# Patch version 0
-
 set ( LINK_LXSU "lxsu")
 set ( LINK_LXSUDO "lxsudo")
 set ( LINK_LXDOAS "lxdoas")
