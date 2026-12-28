@@ -8,24 +8,16 @@ project(lxqt-sudo)
 
 include(GNUInstallDirs)
 
-set(CMAKE_AUTOMOC ON)
-set(CMAKE_AUTOUIC ON)
-set(CMAKE_INCLUDE_CURRENT_DIR ON)
-
 option(UPDATE_TRANSLATIONS "Update source translation translations/*.ts files" OFF)
 
 # Minimum Versions
 set(LXQT_MINIMUM_VERSION "2.5.0")
 set(QT_MINIMUM_VERSION "6.10.0")
 
-find_package(Qt6Widgets ${QT_MINIMUM_VERSION} REQUIRED)
 find_package(lxqt ${LXQT_MINIMUM_VERSION} REQUIRED)
+find_package(Qt6Widgets ${QT_MINIMUM_VERSION} REQUIRED)
+find_package(Threads REQUIRED)
 message(STATUS "Building with Qt${Qt6Core_VERSION}")
-
-# Patch version 0
-
-include(LXQtPreventInSourceBuilds)
-include(LXQtCompilerSettings NO_POLICY_SCOPE)
 
 set ( LINK_LXSU "lxsu")
 set ( LINK_LXSUDO "lxsudo")
@@ -76,7 +68,7 @@ target_link_libraries(lxqt-sudo
     Qt6::Widgets
     util
     lxqt
-    -pthread
+    Threads::Threads
 )
 
 target_compile_definitions(lxqt-sudo
