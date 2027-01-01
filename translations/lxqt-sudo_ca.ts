@@ -74,20 +74,20 @@ Arguments:
   arguments        Optional arguments for command.
 
 </source>
-        <translation type="unfinished">Ús: %1 opció [ordre [arguments...]]
+        <translation>Ús: %1 opció [ordre [arguments...]]
 
-Interfície gràfica d&apos;usuari per a %2/%3/%4
+Interfície gràfica per a %2/%3/%4
 
 Arguments:
 opció:
--h|--help      Imprimeix aquesta ajuda.
--v|--version      Imprimeix informació sobre la versió.
-    -q|--quiet     Make %1 less verbose.
--s|--su      Utilitza %3(1) com a aplicació de fons.
--d|--sudo      Utilitza %2(8) com a aplicació de fons.
--a|--doas      Utilitza %4(1) com a aplicació de fons.
-ordre       Ordre a executar.
-arguments      Arguments opcionals per a l&apos;ordre.
+-h|--help      Mostra aquesta ajuda. 
+-v|--version   Mostra la informació de la versió. 
+-q|--quiet     Fa que %1 sigui menys detallat. 
+-s|--su        Usa %3(1) com a motor. 
+-d|--sudo      Usa %2(8) com a motor. 
+-a|--doas      Usa %4(1) com a motor. 
+ordre            Ordre per executar. 
+arguments        Arguments opcionals per a l&apos;ordre.
 
 </translation>
     </message>

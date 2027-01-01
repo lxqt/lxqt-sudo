@@ -11,17 +11,17 @@
     <message>
         <location filename="../passworddialog.ui" line="42"/>
         <source>Copy command to clipboard</source>
-        <translation>Команданы алмасу буферіне көшіріп алу</translation>
+        <translation>Команданы алмасу буферіне көшіру</translation>
     </message>
     <message>
         <location filename="../passworddialog.ui" line="45"/>
         <source>&amp;Copy</source>
-        <translation>&amp;Көшіріп алу</translation>
+        <translation>&amp;Көшіру</translation>
     </message>
     <message>
         <location filename="../passworddialog.ui" line="83"/>
         <source>The requested action needs administrative privileges.&lt;br&gt;Please enter your password.</source>
-        <translation>Сұралған әрекетке әкімшілік рұқсаттар қажет.&lt;br&gt;Парольді енгізіңіз.</translation>
+        <translation>Сұралған әрекетке әкімші құқықтары қажет.&lt;br&gt;Парольді енгізіңіз.</translation>
     </message>
     <message>
         <location filename="../passworddialog.ui" line="106"/>
@@ -31,7 +31,7 @@
     <message>
         <location filename="../passworddialog.ui" line="109"/>
         <source>A program LXQt sudo calls in background to elevate privileges.</source>
-        <translation>LXQt sudo рұқсаттарды арттыру үшін фонда шақыратын бағдарлама.</translation>
+        <translation>LXQt sudo құқықтарды арттыру үшін фондық режимде шақыратын бағдарлама.</translation>
     </message>
     <message>
         <location filename="../passworddialog.ui" line="119"/>
@@ -51,7 +51,7 @@
     <message>
         <location filename="../passworddialog.cpp" line="60"/>
         <source>Attempt #%1</source>
-        <translation>№%1 талпыныс</translation>
+        <translation>№%1 әрекет</translation>
     </message>
 </context>
 <context>
@@ -87,7 +87,8 @@ Arguments:
     -d|--sudo      Бэкенд ретінде %2(8) қолдану.
     -a|--doas      Бэкенд ретінде %4(1) қолдану.
   команда          Орындалатын команда.
-  аргументтер        Командаға арналған міндетті емес аргументтер.
+  аргументтер      Команданың міндетті емес аргументтері.
+
 </translation>
     </message>
     <message>
@@ -125,7 +126,7 @@ Arguments:
         <location filename="../sudo.cpp" line="329"/>
         <source>%1: Detected attempt to inject privileged command via LC_ALL env(%2). Exiting!
 </source>
-        <translation>%1: LC_ALL env(%2) арқылы рұқсатты команданы енгізу әрекеті анықталды. Шығу!
+        <translation>%1: LC_ALL (%2) орта айнымалысы арқылы жоғары құқықтарды қажет ететін команданы енгізу әрекеті анықталды. Бағдарлама жұмысын тоқтатады!
 </translation>
     </message>
     <message>
@@ -142,14 +143,14 @@ Arguments:
         <location filename="../sudo.cpp" line="348"/>
         <source>%1: Failed to exec &apos;%2&apos;: %3
 </source>
-        <translation>%1: &apos;%2&apos; орындау сәтсіз аяқталды: %3
+        <translation>%1: «%2» командасын орындау сәтсіз аяқталды: %3
 </translation>
     </message>
     <message>
         <location filename="../sudo.cpp" line="413"/>
         <source>Child &apos;%1&apos; process failed!
 %2</source>
-        <translation>Туынды &apos;%1&apos; процесі сәтсіз аяқталды!
+        <translation>Туынды «%1» процесі сәтсіз аяқталды!
 %2</translation>
     </message>
 </context>
